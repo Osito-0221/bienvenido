@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zona de Diseño - Laboratorio Web ASMR</title>
+ <link id="mainStyle" rel="stylesheet" href="/sistema/style.css" />
+<script src="/sistema/switch-style.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Zona de Diseño</h1>
+   <!-- Botón para abrir la barra -->
+<button id="toggleSidebar" class="menu-btn">☰ Menú</button>
+
+<!-- Barra lateral oculta -->
+<div id="sidebar" class="sidebar">
+  <a href="../inicio/index.html">🏠 Inicio</a>
+  <a href="login.html">🔐 Login</a>
+  <a href="registro.html">📝 Registro</a>
+  <a href="diseño.html">🎨 Diseño</a>
+</div>
+  </header>
+
+  <section id="diseño">
+    <h2>🎨 Laboratorio de Estilos</h2>
+    <p>Usa esta zona para experimentar con colores, fuentes, tarjetas y botones. Todo lo que crees aquí puedes copiar y pegar en otras páginas.</p>
+
+    <!-- Tarjeta con fondo degradado -->
+    <div class="card" style="background: linear-gradient(to right, #fce38a, #f38181); color: white;">
+      <h3>Tarjeta vibrante</h3>
+      <p>Perfecta para destacar secciones importantes o promociones.</p>
+    </div>
+
+    <!-- Botón con sombra y animación -->
+    <div class="card">
+      <h3>Botón animado</h3>
+      <button style="box-shadow: 0 4px 10px rgba(0,0,0,0.2); background-color: #ffb6b9; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'"id="switchStyle">Click suave</button>
+    </div>
+
+    <!-- Tarjeta con fuente tipo código -->
+    <div class="card" style="font-family: 'Courier New', monospace;">
+      <h3>Estilo técnico</h3>
+      <button class="style-btn" data-style="style-tech.css">Estilo Técnico Minimalista</button>
+      <p>Ideal para mostrar fragmentos de código o instrucciones técnicas.</p>
+    </div>
+
+    <!-- Tarjeta con borde animado -->
+    <div class="card" style="border: 2px solid #c3bef0; transition: border-color 0.5s ease;">
+      <h3>Borde interactivo</h3>
+      <button class="style-btn" data-style="style-dark.css">Estilo Técnico Oscuro</button>
+      <p>Pasa el mouse por aquí para ver el cambio de color.</p>
+    </div>
+
+    <!-- Tarjeta con ícono y estilo pastel -->
+   <div class="card" style="border: 2px solid #c3bef0; transition: border-color 0.5s ease;">
+      <h3>🌸 Tarjeta ASMR-y</h3>
+      <button class="style-btn" data-style="style.css">Estilo ASMR-y</button>
+
+      <p>Diseño relajante con colores suaves y tipografía amigable.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Laboratorio Web ASMR - Wander
+  </footer>
+</body>
+</html>

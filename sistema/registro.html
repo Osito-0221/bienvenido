@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro de Usuario - Laboratorio Web ASMR</title>
+ <link id="mainStyle" rel="stylesheet" href="style.css" />
+<script src="switch-style.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Registro de Usuario</h1>
+   <!-- Botón para abrir la barra -->
+<button id="toggleSidebar" class="menu-btn">☰ Menú</button>
+
+<!-- Barra lateral oculta -->
+<div id="sidebar" class="sidebar">
+  <a href="../inicio/index.html">🏠 Inicio</a>
+  <a href="login.html">🔐 Login</a>
+  <a href="registro.html">📝 Registro</a>
+  <a href="diseño.html">🎨 Diseño</a>
+</div>
+  </header>
+
+  <section id="registro">
+    <h2>🌸 Crear nueva cuenta</h2>
+    <div class="card" id="registroCard">
+      <form id="registroForm" action="registro.php" method="POST">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" required />
+
+        <label for="usuario">Nombre de usuario</label>
+        <input type="text" id="usuario" name="usuario" required />
+
+        <label for="clave">Contraseña</label>
+        <input type="password" id="clave" name="clave" required />
+
+        <button type="submit">Registrarse</button>
+        <p id="registroMensaje" class="mensaje"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Laboratorio Web ASMR - Wander
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

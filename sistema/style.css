@@ -1,0 +1,220 @@
+:root {
+  --bg: #f3f0ff;
+  --accent: #c3bef0;
+  --hover: #a393eb;
+  --text: #4b3f72;
+  --card: #ffffff;
+  --success: #d4edda;
+  --error: #f8d7da;
+}
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to right, var(--bg), #dcd6f7);
+  color: var(--text);
+}
+
+header {
+  background-color: rgba(255, 255, 255, 0.4);
+  padding: 30px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+  margin: 0 15px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--hover);
+  transform: scale(1.1);
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.card {
+  background-color: var(--card);
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid var(--accent);
+  border-radius: 12px;
+  font-size: 1em;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: var(--hover);
+  outline: none;
+}
+
+button {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--hover);
+  transform: scale(1.05);
+}
+
+.mensaje {
+  margin-top: 15px;
+  font-weight: bold;
+  transition: opacity 0.4s ease;
+}
+
+.success {
+  color: green;
+  background-color: var(--success);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.error {
+  color: red;
+  background-color: var(--error);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: rgba(255,255,255,0.3);
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9em;
+  backdrop-filter: blur(10px);
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2em;
+  }
+  .card {
+    padding: 20px;
+  }
+}
+
+/* Botón flotante para abrir menú */
+.menu-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1001;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Barra lateral oculta */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 220px;
+  height: 100%;
+  background-color: #1f1f1f;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  display: block;
+  padding: 15px 20px;
+  color: #00ffcc;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 1px solid #333;
+}
+
+.sidebar a:hover {
+  background-color: #333;
+}
+
+/* Clase activa para mostrar la barra */
+.sidebar.active {
+  left: 0;
+}
+
+/* ===============================
+   COLORES DEL SIDEBAR POR TEMA
+================================= */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 220px;
+  height: 100%;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+/* ASMR-y */
+.tema-asmr .sidebar {
+  background-color: #c3bef0;
+}
+.tema-asmr .sidebar a {
+  color: white;
+  border-bottom: 1px solid #a393eb;
+}
+
+/* Técnico oscuro */
+.tema-oscuro .sidebar {
+  background-color: #1f1f1f;
+}
+.tema-oscuro .sidebar a {
+  color: #00ffcc;
+  border-bottom: 1px solid #333;
+}
+
+/* Técnico minimalista */
+.tema-minimalista .sidebar {
+  background-color: #ffffff;
+}
+.tema-minimalista .sidebar a {
+  color: #0078d4;
+  border-bottom: 1px solid #ccc;
+}

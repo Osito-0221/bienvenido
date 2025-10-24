@@ -1,0 +1,254 @@
+/* ===============================
+   PALETA Y FUENTE BASE
+================================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* ===============================
+   ENCABEZADO Y NAVEGACIÓN
+================================= */
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #ccc;
+  padding: 30px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #0078d4;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #005a9e;
+}
+
+/* ===============================
+   SECCIONES Y CONTENIDO
+================================= */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+/* ===============================
+   TARJETAS
+================================= */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.01);
+}
+
+/* ===============================
+   BOTONES
+================================= */
+button {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #005a9e;
+  transform: scale(1.05);
+}
+
+/* ===============================
+   FORMULARIOS (Login y Registro)
+================================= */
+form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  background-color: #fafafa;
+  color: #333;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #0078d4;
+  outline: none;
+}
+
+/* ===============================
+   MENSAJES DE VALIDACIÓN
+================================= */
+.mensaje {
+  margin-top: 15px;
+  font-weight: bold;
+  transition: opacity 0.4s ease;
+}
+
+.success {
+  color: #0a8754;
+  background-color: #d2f4e8;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.error {
+  color: #d13438;
+  background-color: #f9d6d5;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* ===============================
+   PIE DE PÁGINA
+================================= */
+footer {
+  background-color: #ffffff;
+  border-top: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #666;
+}
+
+/* ===============================
+   RESPONSIVO
+================================= */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2em;
+  }
+  .card {
+    padding: 20px;
+  }
+}
+
+/* Botón flotante para abrir menú */
+.menu-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1001;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Barra lateral oculta */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 220px;
+  height: 100%;
+  background-color: #1f1f1f;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  display: block;
+  padding: 15px 20px;
+  color: #00ffcc;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 1px solid #333;
+}
+
+.sidebar a:hover {
+  background-color: #333;
+}
+
+/* Clase activa para mostrar la barra */
+.sidebar.active {
+  left: 0;
+}
+
+/* ===============================
+   COLORES DEL SIDEBAR POR TEMA
+================================= */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 220px;
+  height: 100%;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+/* ASMR-y */
+.tema-asmr .sidebar {
+  background-color: #c3bef0;
+}
+.tema-asmr .sidebar a {
+  color: white;
+  border-bottom: 1px solid #a393eb;
+}
+
+/* Técnico oscuro */
+.tema-oscuro .sidebar {
+  background-color: #1f1f1f;
+}
+.tema-oscuro .sidebar a {
+  color: #00ffcc;
+  border-bottom: 1px solid #333;
+}
+
+/* Técnico minimalista */
+.tema-minimalista .sidebar {
+  background-color: #ffffff;
+}
+.tema-minimalista .sidebar a {
+  color: #0078d4;
+  border-bottom: 1px solid #ccc;
+}
